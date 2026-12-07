@@ -306,6 +306,12 @@ Si prefieres el Arduino IDE local en lugar del editor web:
 
 ---
 
+## 💻 Autoría
+
+**Lu Pinheiro** · [GitHub @LucPinheiro](https://github.com/LucPinheiro)
+
+---
+
 <div align="center">
 
 Hecho con ESP32 y Arduino IoT Cloud · Parte del portafolio **esp32-cloud-sensors-portfolio**
