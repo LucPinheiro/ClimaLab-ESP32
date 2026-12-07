@@ -205,13 +205,18 @@ void onTemperaturaChange() {
 
 En el monitor serie (115200 baudios), tras la conexión con la nube, aparece una línea cada 5 segundos:
 
+<p align="center">
+  <img src="docs/img/monitor-serie.png" alt="Monitor serie de Arduino Cloud: ClimaLab_ESP32 en COM8 a 115200 baudios mostrando temperatura y humedad simuladas" width="80%">
+</p>
+<p align="center"><em>Monitor serie de Arduino Cloud con el dispositivo <code>ClimaLab_ESP32</code> en <code>COM8</code> a 115200 baudios.</em></p>
+
 ```
-Temperatura (simulada): 22.70 °C | Humedad (simulada): 49.30 %
-Temperatura (simulada): 21.40 °C | Humedad (simulada): 52.10 %
-Temperatura (simulada): 23.80 °C | Humedad (simulada): 46.60 %
+Temperatura (simulada): 22.20 °C | Humedad (simulada): 52.50 %
+Temperatura (simulada): 22.60 °C | Humedad (simulada): 48.70 %
+Temperatura (simulada): 21.60 °C | Humedad (simulada): 52.50 %
 ```
 
-*(Valores ilustrativos: cambian en cada ejecución.)*
+*(Los valores cambian en cada ejecución.)*
 
 ---
 
@@ -289,7 +294,7 @@ ClimaLab-ESP32/
 ├── arduino_secrets.example.h    # Plantilla de credenciales → copiar como arduino_secrets.h
 ├── .gitignore                   # Excluye arduino_secrets.h
 ├── docs/
-│   └── img/                     # Capturas del dashboard y del editor de Arduino Cloud
+│   └── img/                     # Capturas del dashboard, del editor y del monitor serie
 └── README.md
 ```
 
