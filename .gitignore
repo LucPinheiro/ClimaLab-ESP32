@@ -1,0 +1,6 @@
+# Credenciales WiFi y Secret Key del dispositivo
+arduino_secrets.h
+
+# Compilación local
+build/
+.vscode/
