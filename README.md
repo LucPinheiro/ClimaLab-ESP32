@@ -222,16 +222,17 @@ Temperatura (simulada): 23.80 °C | Humedad (simulada): 46.60 %
 | **Gauge** | `temperatura` | Temperatura actual en °C |
 | **Chart — Historial Térmico** | `temperatura` | Evolución en el tiempo, en modo **LIVE** |
 
-<!-- Sustituye por tus capturas reales -->
-<!--
 <p align="center">
-  <img src="docs/img/dashboard.png" alt="Dashboard Monitor ClimaLab" width="80%">
+  <img src="docs/img/dashboard-monitor-climalab.png" alt="Dashboard Monitor ClimaLab: gauge de temperatura (21.1 °C) e Historial Térmico en modo LIVE" width="100%">
 </p>
+<p align="center"><em>Dashboard <strong>Monitor ClimaLab</strong> en vivo: gauge de temperatura (escala 0–50 °C) e Historial Térmico en modo LIVE con lecturas cada 5 s.</em></p>
+
+### Sketch en el editor de Arduino Cloud
+
 <p align="center">
-  <img src="docs/img/serial-monitor.png" alt="Monitor serie" width="60%">
-  <img src="docs/img/hardware.jpg" alt="Montaje en protoboard" width="35%">
+  <img src="docs/img/arduino-cloud-sketch.webp" alt="Editor de Arduino Cloud con el sketch Untitled_nov23a.ino del Thing ClimaLab_Thing" width="100%">
 </p>
--->
+<p align="center"><em>Thing <code>ClimaLab_Thing</code> con el dispositivo <code>ClimaLab_ESP32 - ESP32 Wrover Module</code> y el sketch <code>Untitled_nov23a.ino</code>.</em></p>
 
 ---
 
@@ -287,6 +288,8 @@ ClimaLab-ESP32/
 ├── thingProperties.h            # Variables del Thing (equivalente al generado por Arduino IoT Cloud)
 ├── arduino_secrets.example.h    # Plantilla de credenciales → copiar como arduino_secrets.h
 ├── .gitignore                   # Excluye arduino_secrets.h
+├── docs/
+│   └── img/                     # Capturas del dashboard y del editor de Arduino Cloud
 └── README.md
 ```
 
